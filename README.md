@@ -4,12 +4,13 @@
   <h1>🚀 M-TAQI-STUDIO</h1>
   <p><b>AI Models • Game Development • Web & Software Architecture</b></p>
   <p><i>A Flagship Creative & Tech Division of <a href="https://taqi-company.duckdns.org/">M.TAQI-COMPANY</a></i></p>
-
-  <p>
-    <a href="https://avelia.oneapp.dev/"><img src="https://shields.io🌟_Main_Project-AVELIA-ff9d00?style=for-the-badge" alt="AVELIA"></a>
-    <a href="https://m.taqi-studio.duckdns.org/"><img src="https://shields.io🌐_Studio_Website-Visit_Now-0078D4?style=for-the-badge" alt="Studio Website"></a>
-    <a href="https://taqi-company.duckdns.org/"><img src="https://shields.io🏢_Parent_Company-M.TAQI--COMPANY-2ea44f?style=for-the-badge" alt="Parent Company"></a>
+<p>
+    <a href="https://huggingface.co/M-TAQI-STUDIO"><img src="https://img.shields.io/badge/🤗_Hugging_Face-M--TAQI--STUDIO-FFD21E?style=for-the-badge" alt="HF Organization"></a>
+    <a href="https://avelia.oneapp.dev/"><img src="https://img.shields.io/badge/🌟_Main_Project-AVELIA-ff9d00?style=for-the-badge" alt="AVELIA"></a>
+    <a href="https://m.taqi-studio.duckdns.org/"><img src="https://img.shields.io/badge/🌐_Studio_Website-Visit_Now-0078D4?style=for-the-badge" alt="Studio Website"></a>
+    <a href="https://taqi-company.duckdns.org/"><img src="https://img.shields.io/badge/🏢_Parent_Company-M.TAQI--COMPANY-2ea44f?style=for-the-badge" alt="Parent Company"></a>
   </p>
+
 </div>
 
 ---
